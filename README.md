@@ -19,6 +19,8 @@ tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 - [Electronics, wiring and control](electronics/README.md)
 - [Prototype verification](tests/validation.md)
 - [Build script](tools/build.py)
+- [R0.1 prototype STL exports](prototype/r0.1/README.md)
+- [Digital validation results](tests/digital-validation.md)
 - [Agent instructions](AGENTS.md)
 
 Air path: metal capture hood → 63 mm nominal flexible hose → inlet plenum → replaceable

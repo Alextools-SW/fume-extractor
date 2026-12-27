@@ -1,0 +1,92 @@
+[
+  {
+    "part": "inlet",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      90.0
+    ],
+    "triangles": 3536,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "prefilter_chamber",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      12.0
+    ],
+    "triangles": 4768,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "support_grid",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      5.0
+    ],
+    "triangles": 3644,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "carbon_chamber",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      40.0
+    ],
+    "triangles": 4784,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "hepa_chamber",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      66.0
+    ],
+    "triangles": 4800,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "hepa_retainer",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      5.0
+    ],
+    "triangles": 2384,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "outlet",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      72.0
+    ],
+    "triangles": 3840,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "fan_adapter",
+    "dimensions_mm": [
+      140.0,
+      140.0,
+      6.0
+    ],
+    "triangles": 1472,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "fit_coupon",
+    "dimensions_mm": [
+      32.75,
+      65.0,
+      18.0
+    ],
+    "triangles": 648,
+    "closed_oriented_edges": true
+  }
+]

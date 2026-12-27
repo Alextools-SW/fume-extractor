@@ -1,0 +1,694 @@
+(kicad_sch (version 20250114) (generator eeschema) (generator_version "10.0")
+(uuid "9287c0b9-d038-53e9-a86a-1d62e2a3059b") (paper "A4")
+(title_block (title "Fume Extractor R0.1 - low voltage wiring") (date "2026-12-27") (rev "0.1"))
+(lib_symbols (symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:Fuse"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "F"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Fuse"
+			(at -1.905 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "fuse"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "*Fuse*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Fuse_0_1"
+			(rectangle
+				(start -0.762 -2.54)
+				(end 0.762 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Fuse_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Switch:SW_SPST"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 0 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPST"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Pole Single Throw (SPST) switch"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch lever"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_SPST_0_0"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.524 0.254) (xy 1.524 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SW_SPST_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 60.96 76.2 0) (mirror y) (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "c2307597-5fb9-548b-a5a8-35f11ead549e")
+      (property "Reference" "J1" (at 60.96 67.31 0) (effects (font (size 1.27 1.27)) )) (property "Value" "24 V INPUT" (at 60.96 71.12 0) (effects (font (size 1.27 1.27)) ))
+      (property "Footprint" "" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 60.96 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (pin "1" (uuid "d98efb1c-575e-5b7e-9aa0-91ba6a48e889"))(pin "2" (uuid "7c15ce8f-2b6d-5e9c-a90c-45c7dea00432"))
+      (instances (project "power" (path "/9287c0b9-d038-53e9-a86a-1d62e2a3059b" (reference "J1") (unit 1))))
+    )
+(symbol (lib_id "Device:Fuse") (at 88.9 76.2 90)  (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "8357a917-7e2d-5015-b854-8f0af419578d")
+      (property "Reference" "F1" (at 88.9 67.31 0) (effects (font (size 1.27 1.27)) )) (property "Value" "2 A T (provisional)" (at 88.9 71.12 0) (effects (font (size 1.27 1.27)) ))
+      (property "Footprint" "" (at 88.9 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 88.9 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 88.9 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (pin "1" (uuid "4d7a6c23-41ae-543a-84eb-a3f177c493ed"))(pin "2" (uuid "c57d2cb0-553c-532c-bc08-0e9da1e5b05c"))
+      (instances (project "power" (path "/9287c0b9-d038-53e9-a86a-1d62e2a3059b" (reference "F1") (unit 1))))
+    )
+(symbol (lib_id "Switch:SW_SPST") (at 121.92 76.2 0)  (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "576734a6-c8c1-591f-82c0-ec8ce3528e7a")
+      (property "Reference" "SW1" (at 121.92 67.31 0) (effects (font (size 1.27 1.27)) )) (property "Value" ">=3 A / 30 VDC" (at 121.92 71.12 0) (effects (font (size 1.27 1.27)) ))
+      (property "Footprint" "" (at 121.92 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 121.92 76.2 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 121.92 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (pin "1" (uuid "fe3eb15e-cd3f-5e53-bd29-dcb196c3995f"))(pin "2" (uuid "c5511a6a-f773-5928-a204-b2ab4381d8fb"))
+      (instances (project "power" (path "/9287c0b9-d038-53e9-a86a-1d62e2a3059b" (reference "SW1") (unit 1))))
+    )
+(symbol (lib_id "Connector_Generic:Conn_01x03") (at 177.8 78.74 0)  (unit 1)
+      (in_bom yes) (on_board yes) (dnp no) (uuid "0e859941-7ce9-580b-866c-676d78832784")
+      (property "Reference" "J2" (at 177.8 67.31 0) (effects (font (size 1.27 1.27)) )) (property "Value" "AF00 BLOWER" (at 177.8 71.12 0) (effects (font (size 1.27 1.27)) ))
+      (property "Footprint" "" (at 177.8 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Datasheet" "" (at 177.8 78.74 0) (effects (font (size 1.27 1.27)) (hide yes))) (property "Description" "" (at 177.8 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+      (pin "1" (uuid "49c6bd59-57a6-5be6-a41c-1f72110b0433"))(pin "2" (uuid "8ac1a167-77b1-54e9-bc36-3928966eb522"))(pin "3" (uuid "8f8a479c-7658-5aac-93c1-0fa5c501fa0f"))
+      (instances (project "power" (path "/9287c0b9-d038-53e9-a86a-1d62e2a3059b" (reference "J2") (unit 1))))
+    )
+(wire (pts (xy 66.04 76.2) (xy 85.09 76.2)) (stroke (width 0) (type default)) (uuid "f02930d4-47da-5858-9906-b8ed583c4b95"))
+(wire (pts (xy 92.71 76.2) (xy 116.84 76.2)) (stroke (width 0) (type default)) (uuid "ecb6e90c-df93-54fc-98a4-a1900c417d2b"))
+(wire (pts (xy 127.0 76.2) (xy 172.72 76.2)) (stroke (width 0) (type default)) (uuid "49850334-9649-509f-a0c4-ea8da2100e20"))
+(wire (pts (xy 66.04 78.74) (xy 72.39 78.74)) (stroke (width 0) (type default)) (uuid "6f8a8b9b-4a20-5b75-bfb5-3bcb8241ce0a"))
+(wire (pts (xy 72.39 78.74) (xy 72.39 91.44)) (stroke (width 0) (type default)) (uuid "3ab39384-fa80-593a-a6fd-41ce2cbc1853"))
+(wire (pts (xy 72.39 91.44) (xy 165.1 91.44)) (stroke (width 0) (type default)) (uuid "3aa11771-5350-576c-8e1d-156e3d9e8496"))
+(wire (pts (xy 165.1 91.44) (xy 165.1 78.74)) (stroke (width 0) (type default)) (uuid "048600ea-99de-5366-b06c-d25a33e69fb4"))
+(wire (pts (xy 165.1 78.74) (xy 172.72 78.74)) (stroke (width 0) (type default)) (uuid "e2cd1455-41ea-5e5d-a0e9-755c8b6f7c82"))
+(label "24V_IN" (at 73.66 76.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "37c9a71c-e27f-5e77-b970-9d7fdd3cb4c2"))
+(label "24V_FUSED" (at 96.52 76.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9578c2e6-c7b3-5035-a634-1c8706ac2311"))
+(label "24V_SWITCHED" (at 135.89 76.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c2f6576c-a6bb-5892-bd67-02495b1afe33"))
+(label "0V_RETURN" (at 101.6 91.44 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7fe46c2a-96c3-5454-bb72-ea42170228d4"))
+(no_connect (at 172.72 81.28) (uuid "dda28f59-834f-5e57-9ee4-40cbc07e8dbd"))
+(text "External certified Mean Well GST60A24-P1J, 24 V DC / 2.5 A; NO INTERNAL MAINS." (at 48.26 52.07 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "3a6763b5-5643-5e9a-b411-4bc8bc5219df"))
+(text "J2 pin 3: tach, insulate and leave unconnected." (at 173.99 85.09 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "338ac6e7-86e1-55a8-90c2-70e6f56febf3"))
+(text "Check polarity, exact blower wire assignment, DC ratings and inrush before connection." (at 48.26 104.14 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "0f0a320e-d168-55e4-b6cd-f038920a3087"))
+(text "Fuse sizing provisional. Guard fan and protect cables; no unverified PWM." (at 48.26 111.76 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "94f66801-a6da-599a-afc0-94e898aa156e"))
+(text "Prototype only - not a certified protective device." (at 48.26 119.38 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "95b5c387-ad35-53bf-a195-bbfc5356c2c8"))
+(sheet_instances (path "/" (page "1"))) (embedded_fonts no) )
