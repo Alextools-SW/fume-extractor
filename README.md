@@ -1,15 +1,21 @@
 # Fume Extractor — modular solder fume capture
 
-Rev 0.2 budget experiment / Rev 0.1 reference · prototype only · design started 2026-12-27
+Rev 0.4 cylindrical cartridge module / earlier reference revisions · prototype only · design started 2026-12-27
 
 A single-workstation fume extractor designed for a Bambu Lab P1S (0.4 mm nozzle).
 Replaceable consumer HEPA cartridge, refillable carbon bed and replaceable prefilter.
-An external 24 V supply powers a documented centrifugal blower. No internal mains
+An external 12 V or 24 V supply powers a documented centrifugal blower, depending on revision. No internal mains
 wiring and no custom PCB required for the first prototype.
 
 **Not a validated protective device.** Filter classification relates to the purchased
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
+
+## Current direction: R0.4 cylindrical cartridge module
+
+[Design, BOM, electronics and test plan](docs/cylindrical-r0.4.md) · [CAD/Blender exports](prototype/r0.4/README.md) · [build123d source](mechanics/build123d/cylindrical_r04.py).
+
+Selected test cartridge: vhbw CONOPU-compatible Ø131 × 93 mm HEPA/carbon. The two-part module has interchangeable 63 mm hose connections; the blower, hood and wiring are not part of this CAD release. All physical fit and extraction tests remain pending.
 
 ## R0.3 compact CAD workflow pilot
 
@@ -18,7 +24,7 @@ tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 The smaller version is an exploratory prototype, not a replacement for the
 R0.2 reference until actual filter fit, flow and protection are verified.
 
-## Current direction: R0.2 budget experiment
+## R0.2 budget experiment
 
 Use the existing combination filter alone for initial fit/flow tests, with an
 optional coarse prefilter, direct printed mouth and standard 120 mm 12 V fan mount.

@@ -1,0 +1,65 @@
+{
+  "status": "geometry only; no physical, airflow, leakage, heat or protection validation",
+  "fit_assumptions_mm": {
+    "cartridge_od": 131,
+    "cartridge_id": 85,
+    "cartridge_h": 93,
+    "seal_od": 129,
+    "seal_id": 87,
+    "compressed_seal": 2
+  },
+  "print_parts": [
+    {
+      "part": "dirty_chamber",
+      "bbox_mm": [
+        202.0,
+        184.0,
+        100.0
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 4536,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "part": "clean_cap_63mm",
+      "bbox_mm": [
+        184.0,
+        184.0,
+        51.9
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 4728,
+      "stl_closed_oriented_edges": true
+    }
+  ],
+  "assemblies": [
+    {
+      "name": "assembled",
+      "parts": 6,
+      "bbox_mm": [
+        202.0,
+        184.0,
+        149.9
+      ],
+      "positive_volume_intersections": []
+    },
+    {
+      "name": "exploded",
+      "parts": 6,
+      "bbox_mm": [
+        202.0,
+        184.0,
+        324.9
+      ],
+      "positive_volume_intersections": []
+    }
+  ],
+  "blender": {
+    "version": "4.3.2",
+    "glbs_imported": true,
+    "native_blend_reopened": true,
+    "objects": 6,
+    "exploded_endpoint_verified": true,
+    "headset_tested": false
+  }
+}

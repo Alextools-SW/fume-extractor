@@ -1,7 +1,7 @@
 # Working instructions
 
 - Keep the work straightforward, modular and reproducible. Rev 0.1 is experimental.
-- Mechanics in OpenSCAD; use confirmed dimensions from the actual filter and fan.
+- Mechanics: build123d for R0.3+; OpenSCAD retained for earlier reference revisions. Use confirmed dimensions from the actual filter and fan; label provisional envelopes.
 - Electronics in low-voltage DC only; use an externally certified AC/DC adapter.
 - Keep BOM, source links, print envelope and validation state synchronized.
 - Treat maximum free airflow and shutoff static pressure as different endpoints;
