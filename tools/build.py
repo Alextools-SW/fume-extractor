@@ -5,7 +5,13 @@ import collections, json, os, re, struct, subprocess, sys
 root=Path(__file__).resolve().parents[1]
 out=root/'build'
 out.mkdir(exist_ok=True)
+budget='--budget' in sys.argv
 parts=['inlet','prefilter_chamber','support_grid','carbon_chamber','hepa_chamber','hepa_retainer','outlet','fan_adapter','fit_coupon']
+
+if budget:
+    parts=['budget_inlet','budget_outlet','budget_guard']
+    out=root/'build'/'budget'
+    out.mkdir(exist_ok=True)
 
 def triangles(path):
     b=path.read_bytes()

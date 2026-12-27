@@ -1,6 +1,6 @@
 # Fume Extractor — modular solder fume capture
 
-Rev 0.1 · prototype only · design started 2026-12-27
+Rev 0.2 budget experiment / Rev 0.1 reference · prototype only · design started 2026-12-27
 
 A single-workstation fume extractor designed for a Bambu Lab P1S (0.4 mm nozzle).
 Replaceable consumer HEPA cartridge, refillable carbon bed and replaceable prefilter.
@@ -11,7 +11,15 @@ wiring and no custom PCB required for the first prototype.
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 
-## Layout
+## Current direction: R0.2 budget experiment
+
+Use the existing combination filter alone for initial fit/flow tests, with an
+optional coarse prefilter, direct printed mouth and standard 120 mm 12 V fan mount.
+See [budget design, components and prices](docs/budget-r0.2.md) and
+[three new prototype STL exports](prototype/r0.2/README.md). Fan selection
+and gas capture are not validated; R0.1 remains an alternate higher-pressure test configuration.
+
+## R0.1 reference layout
 
 - [Component choices and prices](docs/bom.md)
 - [Design and assembly](mechanics/README.md)
@@ -23,7 +31,7 @@ tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 - [Digital validation results](tests/digital-validation.md)
 - [Agent instructions](AGENTS.md)
 
-Air path: metal capture hood → 63 mm nominal flexible hose → inlet plenum → replaceable
+R0.1 air path: metal capture hood → 63 mm nominal flexible hose → inlet plenum → replaceable
 prefilter → refillable granular carbon → Schwaiger 658033 combined H13/carbon
 cartridge (also catches dust from the upstream carbon bed) → outlet plenum →
 centrifugal blower → guarded exhaust (prefer connection to outdoor exhaust).

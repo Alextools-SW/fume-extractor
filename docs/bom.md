@@ -1,5 +1,8 @@
 # Rev 0.1 selection (2026-12-27)
 
+**Current cost-down candidate: see [R0.2 budget design and BOM](budget-r0.2.md).**
+This original higher-pressure configuration is retained for comparison.
+
 Prices observed in supplier search results; availability, shipping, and total cost
 can change. No purchases made.
 

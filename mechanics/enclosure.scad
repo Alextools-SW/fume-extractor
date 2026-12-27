@@ -1,4 +1,4 @@
-// Fume Extractor rev 0.1 — prototype only. All dimensions mm.
+// Fume Extractor rev 0.1 + budget experiments rev 0.2 — prototype only. All dimensions mm.
 // Export: openscad -o build/hepa_chamber.stl -D 'part="hepa_chamber"' mechanics/enclosure.scad
 part = "assembly";
 $fn=72;
@@ -136,6 +136,83 @@ module fit_coupon(){
     translate([bore/2-18,bore/2-55,-eps]) cube([40,65,19]);
   }
 }
+// R0.2 budget option: reuse the existing filter chamber and retainer.
+// The extra carbon bed and prefilter can be omitted for clean-flow bench tests.
+// Standard 120 mm fan mount fits 25/38 mm frames with 105 mm hole pitch.
+// Test actual mounting, opening, gasket and screw length before assembly.
+axial_hole=114;
+axial_pitch=105;
+axial_plate=140;
+budget_inlet_h=72;
+budget_mouth_x=136;
+budget_mouth_y=76;
+module rect_profile(w,l,h,z=0){
+  translate([0,0,z]) linear_extrude(height=h) square([w,l],center=true);
+}
+module axial_holes(h,z=0){
+  for(x=[-axial_pitch/2,axial_pitch/2],y=[-axial_pitch/2,axial_pitch/2])
+    translate([x,y,z-eps]) cylinder(d=bolt_d,h=h+2*eps);
+}
+// Direct capture mouth for low-resistance testing with no hose.
+// Printed part is not a heat-resistant nozzle: keep it away from hot tip/air;
+// use a metal capture extension when positioned near hot-air rework.
+module budget_inlet(){
+  difference(){
+    union(){
+      profile(flange,corner_clip,flange_t);
+      hull(){
+        sq(body,eps,flange_t-eps);
+        rect_profile(budget_mouth_x+8,budget_mouth_y+8,eps,budget_inlet_h-eps);
+      }
+    }
+    hull(){
+      sq(bore,eps,-eps);
+      rect_profile(budget_mouth_x,budget_mouth_y,eps,budget_inlet_h+eps);
+    }
+    holes(flange_t);
+  }
+}
+// Single print combines outlet taper and axial adapter, reducing joints.
+module budget_outlet(){
+  top=outlet_h-flange_t;
+  difference(){
+    union(){
+      profile(flange,corner_clip,flange_t);
+      hull(){sq(body,eps,flange_t-eps);sq(axial_plate,eps,top);}
+      sq(axial_plate,flange_t,top);
+    }
+    hull(){sq(bore,eps,-eps);translate([0,0,top])cylinder(d=axial_hole,h=eps);}
+    translate([0,0,top-eps])cylinder(d=axial_hole,h=flange_t+2*eps);
+    holes(flange_t);
+    axial_holes(flange_t,top);
+  }
+}
+// Printed exhaust-side test grille with integral stand-off.
+// Verify clearance and actual finger access; not a certified guard.
+// Mount with correctly sized through-bolts, washers and nuts.
+module budget_guard(){
+  guard_h=15;
+  rib_h=3;
+  difference(){
+    sq(120,guard_h);
+    translate([0,0,rib_h])cylinder(d=114,h=guard_h-rib_h+eps);
+    for(y=[-56:8:56]) intersection(){
+      translate([0,0,-eps])cylinder(d=114,h=rib_h+2*eps);
+      translate([-58,y-2.8,-eps])cube([116,5.6,rib_h+2*eps]);
+    }
+    axial_holes(guard_h);
+  }
+}
+module budget_assembly(){
+  color("#7594a6") translate([0,0,192]) budget_inlet();
+  color("#6e7c84") translate([0,0,176]) hepa_retainer();
+  color("#689caa") translate([0,0,96]) stage(hepa_h,1);
+  color("#eee9db",.8) translate([-filter_w/2,-filter_w/2,103]) cube([filter_w,filter_w,filter_h]);
+  color("#7594a6") translate([0,0,80]) rotate([180,0,0]) budget_outlet();
+  // Fan reference envelope; actual part not modeled here.
+  color("#333333",.6) translate([-60,-60,-40]) cube([120,120,38]);
+  color("#6e7c84") translate([0,0,-60]) budget_guard();
+}
 module assembly(){
   // Exploded concept, air from top to bottom. Cartridge and media are reference solids.
   color("#7594a6") translate([0,0,350]) inlet();
@@ -161,4 +238,8 @@ else if(part=="hepa_retainer") hepa_retainer();
 else if(part=="fan_adapter") fan_adapter();
 else if(part=="fit_coupon") fit_coupon();
 else if(part=="assembly") assembly();
+else if(part=="budget_inlet") budget_inlet();
+else if(part=="budget_outlet") budget_outlet();
+else if(part=="budget_guard") budget_guard();
+else if(part=="budget_assembly") budget_assembly();
 else assert(false,str("Unknown part: ",part));

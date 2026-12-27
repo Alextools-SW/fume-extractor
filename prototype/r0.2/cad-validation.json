@@ -1,0 +1,32 @@
+[
+  {
+    "part": "budget_inlet",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      72.0
+    ],
+    "triangles": 2400,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "budget_outlet",
+    "dimensions_mm": [
+      238.0,
+      238.0,
+      72.0
+    ],
+    "triangles": 3840,
+    "closed_oriented_edges": true
+  },
+  {
+    "part": "budget_guard",
+    "dimensions_mm": [
+      120.0,
+      120.0,
+      15.0
+    ],
+    "triangles": 1752,
+    "closed_oriented_edges": true
+  }
+]
