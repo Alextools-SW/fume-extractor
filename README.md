@@ -11,6 +11,13 @@ wiring and no custom PCB required for the first prototype.
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 
+## R0.3 compact CAD workflow pilot
+
+[Compact filter options and CAD workflow](docs/compact-r0.3.md) · [STEP/STL and GLB demo exports](prototype/r0.3/README.md) · [build123d source](mechanics/build123d/compact_demo.py).
+
+The smaller version is an exploratory prototype, not a replacement for the
+R0.2 reference until actual filter fit, flow and protection are verified.
+
 ## Current direction: R0.2 budget experiment
 
 Use the existing combination filter alone for initial fit/flow tests, with an
