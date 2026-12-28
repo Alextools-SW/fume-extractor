@@ -1,0 +1,103 @@
+{
+  "filter": {
+    "name": "airtok",
+    "od": 141,
+    "id": 91,
+    "h": 155,
+    "status": "published envelope; seal lands provisional",
+    "seal_od": 139,
+    "seal_id": 93
+  },
+  "shell": {
+    "inner": 178,
+    "height": 200
+  },
+  "stand_height_mm": 12,
+  "print_parts": [
+    {
+      "part": "shared_chamber",
+      "bbox_mm": [
+        214.0,
+        214.0,
+        200.0
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 5196,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "part": "shared_clean_cap",
+      "bbox_mm": [
+        214.0,
+        214.0,
+        51.9
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 4728,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "part": "shared_side_spigot",
+      "bbox_mm": [
+        84.0,
+        84.0,
+        30.9
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 2048,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "part": "filter_lower_adapter",
+      "bbox_mm": [
+        148.0,
+        148.0,
+        16.0
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 1340,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "part": "filter_upper_adapter",
+      "bbox_mm": [
+        148.0,
+        148.0,
+        28.0
+      ],
+      "valid_single_solid": true,
+      "stl_triangles": 2184,
+      "stl_closed_oriented_edges": true
+    }
+  ],
+  "assemblies": [
+    {
+      "name": "assembled",
+      "parts": 11,
+      "bbox_mm": [
+        236.9,
+        214.0,
+        249.9
+      ],
+      "positive_volume_intersections": []
+    },
+    {
+      "name": "exploded",
+      "parts": 11,
+      "bbox_mm": [
+        271.9,
+        214.0,
+        609.9
+      ],
+      "positive_volume_intersections": []
+    }
+  ],
+  "blender": {
+    "version": "4.3.2",
+    "glbs_imported": true,
+    "native_blend_reopened": true,
+    "objects": 11,
+    "exploded_endpoint_verified": true,
+    "headset_tested": false
+  }
+}

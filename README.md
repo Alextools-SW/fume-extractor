@@ -1,9 +1,9 @@
 # Fume Extractor — modular solder fume capture
 
-Rev 0.4 cylindrical cartridge module / earlier reference revisions · prototype only · design started 2026-12-27
+Rev 0.5 modular filter cartridge module / earlier reference revisions · prototype only · design started 2026-12-27
 
 A single-workstation fume extractor designed for a Bambu Lab P1S (0.4 mm nozzle).
-Replaceable consumer HEPA cartridge, refillable carbon bed and replaceable prefilter.
+Replaceable consumer HEPA/carbon cartridge; optional additional carbon and prefilter stages.
 An external 12 V or 24 V supply powers a documented centrifugal blower, depending on revision. No internal mains
 wiring and no custom PCB required for the first prototype.
 
@@ -11,7 +11,13 @@ wiring and no custom PCB required for the first prototype.
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 
-## Current direction: R0.4 cylindrical cartridge module
+## Current direction: R0.5 interchangeable filter module
+
+[Modular design and compatibility limits](docs/modular-r0.5.md) · [CAD/Blender downloads](prototype/r0.5/README.md) · [build123d source](mechanics/build123d/modular_r05.py).
+
+The shared body, cap and 63 mm side port fit two documented radial cartridge envelopes with replaceable upper/lower adapters. A shorter body is available; Trotec support requires actual measurements. CAD geometry is tested, physical fit and filtration are not.
+
+## R0.4 cylindrical cartridge module
 
 [Design, BOM, electronics and test plan](docs/cylindrical-r0.4.md) · [CAD/Blender exports](prototype/r0.4/README.md) · [build123d source](mechanics/build123d/cylindrical_r04.py).
 
