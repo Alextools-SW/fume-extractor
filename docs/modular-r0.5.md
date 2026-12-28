@@ -82,9 +82,7 @@ The blower stays separate downstream of the clean cap; the same low-voltage
 wiring and control concept from [R0.4](cylindrical-r0.4.md) remains applicable.
 A high-static-pressure centrifugal blower, not simply a free-air PC-fan flow
 rating, should be evaluated. The R0.4 Delta reference is a test candidate only;
-do not infer operating flow from the free-air or shutoff endpoint. The exact
-blower bracket and power/speed electronics await the actual blower model,
-drawing and loaded measurements; no PCB or mains wiring is added here.
+do not infer operating flow from the free-air or shutoff endpoint. See [R0.6 blower interfaces](blower-r0.6.md) for two drawing-based preliminary adapter kits and [low-voltage test wiring](../electronics/blower-r0.6.md). Actual blower mating, outlet retention and loaded measurements remain pending; no PCB or mains wiring is added here.
 
 After changing a cartridge, measure pressure drop, real flow with hose/hood,
 and capture under actual work geometry, and test leakage/bypass and loaded

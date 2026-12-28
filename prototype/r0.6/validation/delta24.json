@@ -1,0 +1,104 @@
+{
+  "fan": {
+    "sku": "BFB1224GH-AF00",
+    "box": [
+      120,
+      120,
+      32
+    ],
+    "intake": 76,
+    "mounts": [
+      [
+        52.5,
+        57.5
+      ],
+      [
+        -52.5,
+        -47.5
+      ]
+    ],
+    "outlet_outer": [
+      32,
+      60
+    ],
+    "outlet_inner_width": 26.7,
+    "seal_outer": 94,
+    "volts": 24
+  },
+  "parts": [
+    {
+      "name": "inlet_adapter",
+      "bbox_mm": [
+        122.0,
+        122.0,
+        59.9
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 3264,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "outlet_adapter",
+      "bbox_mm": [
+        63.0,
+        68.0,
+        75.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 2232,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "inlet_fit_coupon",
+      "bbox_mm": [
+        122.0,
+        122.0,
+        6.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1752,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "outlet_fit_coupon",
+      "bbox_mm": [
+        40.0,
+        68.0,
+        7.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 48,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "mounting_foot",
+      "bbox_mm": [
+        42.0,
+        24.0,
+        20.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1704,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "pressure_tap_spool",
+      "bbox_mm": [
+        76.0,
+        76.0,
+        80.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 2108,
+      "stl_closed_oriented_edges": true
+    }
+  ],
+  "actual_hardware_tested": false,
+  "airflow_tested": false,
+  "blender": {
+    "version": "4.3.2",
+    "glb_imported": true,
+    "native_reopened": true,
+    "objects": 5
+  }
+}

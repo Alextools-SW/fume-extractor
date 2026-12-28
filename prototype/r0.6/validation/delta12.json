@@ -1,0 +1,104 @@
+{
+  "fan": {
+    "sku": "BFB1012VH-AF00",
+    "box": [
+      97.2,
+      94.4,
+      33
+    ],
+    "intake": 58.9,
+    "mounts": [
+      [
+        39,
+        39
+      ],
+      [
+        -32,
+        -32
+      ]
+    ],
+    "outlet_outer": [
+      33,
+      57.9
+    ],
+    "outlet_inner_width": 29.3,
+    "seal_outer": 76,
+    "volts": 12
+  },
+  "parts": [
+    {
+      "name": "inlet_adapter",
+      "bbox_mm": [
+        88.5,
+        88.5,
+        59.9
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 3256,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "outlet_adapter",
+      "bbox_mm": [
+        63.0,
+        65.9,
+        75.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 2064,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "inlet_fit_coupon",
+      "bbox_mm": [
+        88.5,
+        88.5,
+        6.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1744,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "outlet_fit_coupon",
+      "bbox_mm": [
+        41.0,
+        65.9,
+        7.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 48,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "mounting_foot",
+      "bbox_mm": [
+        42.0,
+        24.0,
+        20.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1704,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "pressure_tap_spool",
+      "bbox_mm": [
+        76.0,
+        76.0,
+        80.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 2108,
+      "stl_closed_oriented_edges": true
+    }
+  ],
+  "actual_hardware_tested": false,
+  "airflow_tested": false,
+  "blender": {
+    "version": "4.3.2",
+    "glb_imported": true,
+    "native_reopened": true,
+    "objects": 5
+  }
+}

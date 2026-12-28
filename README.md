@@ -1,6 +1,6 @@
 # Fume Extractor — modular solder fume capture
 
-Rev 0.5 modular filter cartridge module / earlier reference revisions · prototype only · design started 2026-12-27
+Rev 0.6 modular blower and filter cartridge modules / earlier reference revisions · prototype only · design started 2026-12-27
 
 A single-workstation fume extractor designed for a Bambu Lab P1S (0.4 mm nozzle).
 Replaceable consumer HEPA/carbon cartridge; optional additional carbon and prefilter stages.
@@ -11,7 +11,13 @@ wiring and no custom PCB required for the first prototype.
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 
-## Current direction: R0.5 interchangeable filter module
+## Current direction: R0.6 modular blower interfaces
+
+[Blower selection, mounting and test plan](docs/blower-r0.6.md) · [CAD/Blender downloads](prototype/r0.6/README.md) · [Low-voltage electronics](electronics/blower-r0.6.md).
+
+Two Delta radial blower variants (12 V and 24 V) have interchangeable hose adapters, fit coupons, shared feet and an optional differential-pressure tap spool. The 24 V fan is the preferred clean-air test candidate. Actual fan mating and outlet retention need physical verification before operation.
+
+## R0.5 interchangeable filter module
 
 [Modular design and compatibility limits](docs/modular-r0.5.md) · [CAD/Blender downloads](prototype/r0.5/README.md) · [build123d source](mechanics/build123d/modular_r05.py).
 
