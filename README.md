@@ -1,6 +1,6 @@
 # Fume Extractor — modular solder fume capture
 
-Rev 0.7 low-cost direct fan module / earlier reference revisions · prototype only · design started 2026-12-27
+Rev 0.7.1 measured corner-mount low-cost fan module / earlier reference revisions · prototype only · design started 2026-12-27
 
 A single-workstation fume extractor designed for a Bambu Lab P1S (0.4 mm nozzle).
 Replaceable consumer HEPA/carbon cartridge; optional additional carbon and prefilter stages.
@@ -11,7 +11,13 @@ wiring and no custom PCB required for the first prototype.
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 
-## Current direction: R0.7 low-cost first prototype
+## Current direction: R0.7.1 measured blower mount
+
+[Measured geometry and fit checks](docs/budget-r0.7.1.md) · [Updated cap, fit coupons and Blender](prototype/r0.7.1/README.md).
+
+User-measured 120 mm base, 105 mm corner pitch, 76.7 mm intake and 33 mm mounting distance. Three corner posts with blind M4 pilots replace the previous fan mount. Existing R0.7 chamber and nozzles unchanged. Physical fit and actual filter dimensions pending.
+
+## R0.7 low-cost first prototype
 
 [Budget BOM and purchase links](docs/budget-r0.7.md) · [CAD/Blender downloads](prototype/r0.7/README.md) · [Parametric CAD](mechanics/build123d/budget_r07.py).
 
