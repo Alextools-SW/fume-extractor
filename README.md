@@ -1,6 +1,6 @@
 # Fume Extractor — modular solder fume capture
 
-Rev 0.7.2 measured filter and blower low-cost module / earlier reference revisions · prototype only · design started 2026-12-27
+Rev 0.7.3 integrated filter foam low-cost module / earlier reference revisions · prototype only · design started 2026-12-27
 
 A single-workstation fume extractor designed for a Bambu Lab P1S (0.4 mm nozzle).
 Replaceable consumer HEPA/carbon cartridge; optional additional carbon and prefilter stages.
@@ -11,7 +11,13 @@ wiring and no custom PCB required for the first prototype.
 element, not this assembly. Gas removal, leakage and actual source capture must be
 tested. Prefer safely routed outdoor exhaust and maintain room ventilation.
 
-## Current direction: R0.7.2 measured filter envelope
+## Current direction: R0.7.3 integrated filter foam
+
+[Compression design and sealing assumptions](docs/budget-r0.7.3.md) · [Updated CAD and Blender](prototype/r0.7.3/README.md).
+
+The cartridge has approximately 0.5 mm protruding integral foam on each end. Remove duplicate gaskets, target 0.25 mm compression per face and fix the lid gap with printed stops. Actual compression and sealing remain unverified. R0.7.2 cap geometry unchanged.
+
+## R0.7.2 measured filter envelope
 
 [Measured filter geometry and seal assumptions](docs/budget-r0.7.2.md) · [Updated CAD, filter fit coupon and Blender](prototype/r0.7.2/README.md).
 

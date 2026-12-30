@@ -1,0 +1,180 @@
+{
+  "filter_dimensions": {
+    "od": 131.75,
+    "id": 86.92,
+    "h": 92.77,
+    "seal_od": 129.75,
+    "seal_id": 88.92
+  },
+  "filter_envelope_user_measured": true,
+  "filter_foam_integrated_both_ends": true,
+  "foam_protrusion_each_mm": 0.5,
+  "foam_target_compression_each_mm": 0.25,
+  "filter_face_gap_mm": 92.27,
+  "filter_sealing_tested": false,
+  "filter_locator_radial_clearance_mm": 1.0,
+  "housing_and_fan_gasket_compressed_thickness_assumed_mm": 2,
+  "port_od_mm": 50.0,
+  "port_id_mm": 44.0,
+  "fan_user_measurements": {
+    "base_mm": [
+      120,
+      120
+    ],
+    "intake_diameter_mm": 76.7,
+    "corner_pitch_mm": [
+      105,
+      105
+    ],
+    "intake_center_from_left_and_bottom_mm": [
+      60,
+      55
+    ],
+    "corner_hole_diameter_mm": 4.5,
+    "mount_plane_to_intake_mm": 33,
+    "cap_mounts_mm": [
+      [
+        -52.5,
+        47.5
+      ],
+      [
+        52.5,
+        47.5
+      ],
+      [
+        52.5,
+        -57.5
+      ]
+    ],
+    "post_clearance_verified": false
+  },
+  "parts": [
+    {
+      "name": "budget_chamber",
+      "bbox_mm": [
+        198.875,
+        184.0,
+        97.27
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 6536,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "budget_direct_fan_cap",
+      "bbox_mm": [
+        184.0,
+        184.0,
+        64.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 6408,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "wide_hood_140x75",
+      "bbox_mm": [
+        156.0,
+        91.0,
+        83.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1892,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "focused_hood_55x35",
+      "bbox_mm": [
+        67.0,
+        50.0,
+        57.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 2262,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "fan_inlet_fit_coupon",
+      "bbox_mm": [
+        117.0,
+        117.0,
+        4.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 2208,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "corner_post_clearance_coupon",
+      "bbox_mm": [
+        12.0,
+        12.0,
+        33.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 668,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "filter_seat_fit_coupon",
+      "bbox_mm": [
+        138.75,
+        138.75,
+        6.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1008,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "optional_exhaust_adapter",
+      "bbox_mm": [
+        50.0,
+        69.4,
+        75.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 1996,
+      "stl_closed_oriented_edges": true
+    },
+    {
+      "name": "exhaust_fit_coupon",
+      "bbox_mm": [
+        40.0,
+        69.4,
+        7.0
+      ],
+      "single_valid_solid": true,
+      "stl_triangles": 48,
+      "stl_closed_oriented_edges": true
+    }
+  ],
+  "assemblies": [
+    {
+      "state": "assembled",
+      "bbox_mm": [
+        198.875,
+        184.0,
+        159.27
+      ],
+      "positive_volume_overlaps": []
+    },
+    {
+      "state": "exploded",
+      "bbox_mm": [
+        198.875,
+        184.0,
+        445.54
+      ],
+      "positive_volume_overlaps": []
+    }
+  ],
+  "blender": {
+    "version": "4.3.2",
+    "glbs_imported": true,
+    "native_blend_reopened": true,
+    "objects": 10,
+    "exploded_endpoint_verified": true,
+    "headset_tested": false
+  }
+}
